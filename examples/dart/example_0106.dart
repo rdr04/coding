@@ -1,0 +1,40 @@
+double mean(List<double> values) {
+  if (values.isEmpty) throw ArgumentError("Empty sample");
+  return values.reduce((a, b) => a + b) / values.length;
+}
+const double sample0 = 0.0;
+const double sample1 = 1.0;
+const double sample2 = 2.0;
+const double sample3 = 3.0;
+const double sample4 = 4.0;
+const double sample5 = 5.0;
+const double sample6 = 6.0;
+const double sample7 = 7.0;
+const double sample8 = 8.0;
+const double sample9 = 9.0;
+const double sample10 = 10.0;
+const double sample11 = 11.0;
+const double sample12 = 12.0;
+const double sample13 = 13.0;
+const double sample14 = 14.0;
+const double sample15 = 15.0;
+const double sample16 = 16.0;
+const double sample17 = 17.0;
+const double sample18 = 18.0;
+const double sample19 = 19.0;
+const double sample20 = 20.0;
+const double sample21 = 21.0;
+const double sample22 = 22.0;
+const double sample23 = 23.0;
+const double sample24 = 24.0;
+const double sample25 = 25.0;
+const double sample26 = 26.0;
+const double sample27 = 27.0;
+const double sample28 = 28.0;
+const double sample29 = 29.0;
+const double sample30 = 30.0;
+const double sample31 = 31.0;
+const double sample32 = 32.0;
+const double sample33 = 33.0;
+const double sample34 = 34.0;
+/* .......... */
